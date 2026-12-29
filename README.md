@@ -31,15 +31,11 @@
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" /> \</p>
 
 **Backend Development & Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,mongodb,redis](https://skillicons.dev/icons?i=nodejs,express,python,mongodb,redis)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,mongodb,redis](https://skillicons.dev/icons?i=nodejs,express,python,mongodb,redis)" /> \</p>
 
 **DevOps & Cloud Infrastructure**
 
@@ -51,21 +47,13 @@
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mahidev1228&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mahidev1228\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mahidev1228&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=mahidev1228\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mahidev1228&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mahidev1228\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mahidev1228&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=mahidev1228\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" alt="Top Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=mahidev1228&theme=github-dark-blue&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=mahidev1228\&theme=github-dark-blue\&hide_border=true\&background=0D1117)" alt="Contribution Streak"/>
-&#x20; \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mahidev1228&theme=github_dark&utcOffset=6](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mahidev1228\&theme=github_dark\&utcOffset=6)" alt="Productive Time"/>
-\</p>
+\<p align="center">   \<img width="49%" src="[https://streak-stats.demolab.com?user=mahidev1228&theme=github-dark-blue&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=mahidev1228\&theme=github-dark-blue\&hide_border=true\&background=0D1117)" alt="Contribution Streak"/>   \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mahidev1228&theme=github_dark&utcOffset=6](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mahidev1228\&theme=github_dark\&utcOffset=6)" alt="Productive Time"/> \</p>
 
 ### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img width="98%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mahidev1228&bg_color=0d1117&color=9ca3af&line=6366f1&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=mahidev1228\&bg_color=0d1117\&color=9ca3af\&line=6366f1\&point=ffffff\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" alt="Contribution Activity Graph"/>
-\</p>
+\<p align="center">   \<img width="98%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mahidev1228&bg_color=0d1117&color=9ca3af&line=6366f1&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=mahidev1228\&bg_color=0d1117\&color=9ca3af\&line=6366f1\&point=ffffff\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" alt="Contribution Activity Graph"/> \</p>
 
 ---
 
